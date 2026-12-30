@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark}
+html,body{margin:0;width:100%;height:100%;background:#050505;color:#eee;font-family:Georgia,"Times New Roman",serif;overflow:hidden}
+#app{width:100%;height:100%;min-height:100svh;position:relative;background:#050505}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px 4.5%;transition:opacity .7s ease}
+.hidden{opacity:0;pointer-events:none}
+.terminal{font-family:ui-monospace,monospace;font-size:13px;line-height:1.35;margin-bottom:25px}
+.terminal p{margin:0 0 5px}
+.red{color:#f04b70}.white{color:#ddd;font-weight:bold}.green{color:#42e58b;font-weight:bold}
+.prompt{font-size:14px;font-style:italic;font-weight:bold;margin:0 0 22px}
+.secret{height:42px;max-width:290px;border:1px solid #f24a70;background:#a50f36;color:white;font-family:ui-monospace,monospace;font-size:12px;font-weight:bold;letter-spacing:.5px;padding:0 18px;text-align:center;box-shadow:0 0 16px #9b103344}
+.secret span{font-size:16px;margin-right:9px}
+.hint{font-size:11px;color:#aaa;margin-top:17px}
+#reveal{justify-content:flex-start;padding:12px 0 18px}
+.heart-wrap{height:65%;width:100%;display:flex;align-items:center;justify-content:center;min-height:300px}
+#heart{width:100%;height:100%;display:block}
+.code-window{width:100%;height:22%;min-height:118px;max-height:180px;background:#090b0f;border:1px solid #20242b;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px #000}
+.code-top{height:36px;border-bottom:1px solid #20242b;display:flex;align-items:center;gap:6px;padding:0 9px;font-family:ui-monospace,monospace}
+.dot{width:9px;height:9px;border-radius:50%}.red-dot{background:#f05b62}.yellow-dot{background:#f5c04f}.green-dot{background:#38c96b}
+.filename{font-size:10px;color:#89909b;margin-left:7px}.close{margin-left:auto;color:#7d8490}
+#code{margin:0;padding:9px 12px;color:#c7d0df;font:10px/1.65 ui-monospace,monospace;white-space:pre-wrap}
+.love-caption{text-align:center;color:#e65a76;font-size:12px;margin:9px 0 0}
+@media(min-width:600px){.screen{max-width:460px;margin:auto}.heart-wrap{height:66%}}

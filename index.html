@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#050505">
+  <title>Secret message</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main id="app">
+    <section id="intro" class="screen">
+      <div class="terminal">
+        <p class="red">[system] Initializing heart.PROTOCOL_v2.0...</p>
+        <p><span class="white">[status]</span> <span class="green">READY</span></p>
+      </div>
+      <p class="prompt">&gt; Секретное сообщение для тебя, открой его</p>
+      <button id="open" class="secret"><span>♙</span> СЕКРЕТНОЕ СООБЩЕНИЕ</button>
+      <p class="hint">(или просто нажми в любом месте)</p>
+    </section>
+
+    <section id="reveal" class="screen hidden">
+      <div class="heart-wrap">
+        <canvas id="heart"></canvas>
+      </div>
+      <div class="code-window">
+        <div class="code-top"><span class="dot red-dot"></span><span class="dot yellow-dot"></span><span class="dot green-dot"></span><span class="filename">heart.py — main()</span><span class="close">×</span></div>
+        <pre id="code"></pre>
+      </div>
+      <p class="love-caption" id="caption">I love you. Я люблю тебя.</p>
+    </section>
+    <audio id="song" src="song.mp3" preload="auto" loop></audio>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
